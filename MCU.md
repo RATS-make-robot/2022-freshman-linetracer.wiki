@@ -9,8 +9,10 @@
 - https://docs.arduino.cc/hardware/nano
 
 ## PINOUT
+<img src = "https://user-images.githubusercontent.com/48342925/150673565-cdc0e931-406c-4c78-8335-e378e10e6777.png" width = "90%">
 
-<img src = "https://user-images.githubusercontent.com/48342925/150673565-cdc0e931-406c-4c78-8335-e378e10e6777.png" width = "80%">
+## Tech Specs
+<img src = "https://user-images.githubusercontent.com/48342925/150673687-54cb07b9-1131-47f9-abea-8b2564b8910f.png">
 
 ## 정품보드 VS 호환보드
 
