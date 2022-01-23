@@ -1,5 +1,3 @@
-Welcome to the 2022-freshman-linetracer wiki!
-
 ## RATS 신입부원
 ### 1학기
 - RATS 가입(준회원)
