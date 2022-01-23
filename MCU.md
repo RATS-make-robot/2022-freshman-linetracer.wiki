@@ -1,6 +1,6 @@
 ## 제품명
 - 아두이노 나노 호환보드 CH340 [SZH-EK025]
-<img src = "https://user-images.githubusercontent.com/48342925/150673230-9a6d21d2-e70f-477a-a300-6f7a6c1e6234.png" width = "30%">
+<img src = "https://user-images.githubusercontent.com/48342925/150673230-9a6d21d2-e70f-477a-a300-6f7a6c1e6234.png" width = "50%">
 
 ## 판매처
 - https://www.devicemart.co.kr/goods/view?no=1342039
@@ -10,7 +10,7 @@
 
 ## PINOUT
 
-<img src = "https://user-images.githubusercontent.com/48342925/150673565-cdc0e931-406c-4c78-8335-e378e10e6777.png" width = "70%">
+<img src = "https://user-images.githubusercontent.com/48342925/150673565-cdc0e931-406c-4c78-8335-e378e10e6777.png" width = "80%">
 
 ## 정품보드 VS 호환보드
 
